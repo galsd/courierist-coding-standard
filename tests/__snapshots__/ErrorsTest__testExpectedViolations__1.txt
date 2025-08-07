@@ -27,16 +27,17 @@ PHP CODE SNIFFER VIOLATION SOURCE SUMMARY
 [x] Generic.Files.LineEndings.InvalidEOLChar                                            1
 [ ] Generic.Files.LineLength.TooLong                                                    1
 [x] Generic.Formatting.DisallowMultipleStatements.SameLine                              1
-[x] Generic.Formatting.NoSpaceAfterCast.SpaceFound                                      1
+[x] Generic.Formatting.SpaceAfterCast.TooMuchSpace                                      1
 [x] PSR2.Files.ClosingTag.NotAllowed                                                    1
 [x] PSR2.Files.EndFileNewline.NoneFound                                                 1
 [x] PSR2.Files.EndFileNewline.TooMany                                                   1
+[ ] PSR12.Files.FileHeader.HeaderPosition                                               1
 [x] SlevomatCodingStandard.Classes.RequireAbstractOrFinal.ClassNeitherAbstractNorFinal  1
 [x] Squiz.WhiteSpace.SemicolonSpacing.Incorrect                                         1
 [x] Squiz.WhiteSpace.SuperfluousWhitespace.EmptyLines                                   1
 [x] Squiz.WhiteSpace.SuperfluousWhitespace.EndLine                                      1
 ---------------------------------------------------------------------------------------------
-A TOTAL OF 38 SNIFF VIOLATIONS WERE FOUND IN 32 SOURCES
+A TOTAL OF 39 SNIFF VIOLATIONS WERE FOUND IN 33 SOURCES
 ---------------------------------------------------------------------------------------------
 PHPCBF CAN FIX THE 16 MARKED SOURCES AUTOMATICALLY (22 VIOLATIONS IN TOTAL)
 ---------------------------------------------------------------------------------------------

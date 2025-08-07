@@ -23,6 +23,18 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/).
 * Do not require arrow functions.
 * Allow use of "Exception" and "Error" suffixes in class name.
 
+## 2.3.1 - 2025-05-23
+
+* Use `Generic.WhiteSpace.LanguageConstructSpacing` instead of the deprecated
+  `Squiz.WhiteSpace.LanguageConstructSpacing`.
+
+
+## 2.3.0 - 2025-02-28
+
+* Switch from `SlevomatCodingStandard.TypeHints.UnionTypeHintFormat` to
+  `SlevomatCodingStandard.TypeHints.DNFTypeHintFormat`.
+* Bump minimum required version of slevomat/coding-standard to `^8.16.0`.
+
 
 ## 2.2.0 - 2023-03-17
 
