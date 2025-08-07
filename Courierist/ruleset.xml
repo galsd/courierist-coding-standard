@@ -105,6 +105,18 @@
     <!-- Require comma after last element in a multi-line method/function declaration -->
     <rule ref="SlevomatCodingStandard.Functions.RequireTrailingCommaInDeclaration"/>
 
+    <!-- Require no empty lines between attribute and its target -->
+    <rule ref="SlevomatCodingStandard.Attributes.AttributeAndTargetSpacing"/>
+
+    <!-- Require that only one attribute can be placed inside `#[]` -->
+    <rule ref="SlevomatCodingStandard.Attributes.DisallowAttributesJoining"/>
+
+    <!-- Forbid multiple attributes in one line -->
+    <rule ref="SlevomatCodingStandard.Attributes.DisallowMultipleAttributesPerLine"/>
+
+    <!-- Requires that attributes are always after documentation comment -->
+    <rule ref="SlevomatCodingStandard.Attributes.RequireAttributeAfterDocComment"/>
+
     <!-- Require presence of constant visibility -->
     <rule ref="SlevomatCodingStandard.Classes.ClassConstantVisibility">
         <properties>
@@ -125,6 +137,9 @@
     <!-- Require usage of ::class instead of __CLASS__, get_class(), get_class($this), get_called_class() and get_parent_class() -->
     <rule ref="SlevomatCodingStandard.Classes.ModernClassNameReference"/>
 
+    <!-- Require classes be ether abstract or final -->
+    <rule ref="SlevomatCodingStandard.Classes.RequireAbstractOrFinal" phpcs-only="true"/>
+
     <!-- Forbid uses of multiple traits separated by comma -->
     <rule ref="SlevomatCodingStandard.Classes.TraitUseDeclaration"/>
 
@@ -137,9 +152,6 @@
             <property name="linesCountBetweenUses" value="0"/>
         </properties>
     </rule>
-
-    <!-- Require classes be ether abstract or final -->
-    <rule ref="SlevomatCodingStandard.Classes.RequireAbstractOrFinal" phpcs-only="true"/>
 
     <rule ref="SlevomatCodingStandard.Commenting.DocCommentSpacing">
         <properties>
@@ -201,6 +213,12 @@
     <!-- Forbid fancy yoda conditions -->
     <rule ref="SlevomatCodingStandard.ControlStructures.DisallowYodaComparison"/>
 
+    <!-- Forbid `empty(...)` operator -->
+    <rule ref="SlevomatCodingStandard.ControlStructures.DisallowEmpty"/>
+
+    <!-- Require consistent formatting of ternary operator -->
+    <rule ref="SlevomatCodingStandard.ControlStructures.DisallowTrailingMultiLineTernaryOperator"/>
+
     <!-- Require language constructs without parentheses -->
     <rule ref="SlevomatCodingStandard.ControlStructures.LanguageConstructWithParentheses"/>
 
@@ -221,6 +239,21 @@
 
     <!-- Require using Throwable instead of Exception -->
     <rule ref="SlevomatCodingStandard.Exceptions.ReferenceThrowableOnly"/>
+
+    <!-- Require non-capturing catch when the variable with exception is not used -->
+    <rule ref="SlevomatCodingStandard.Exceptions.RequireNonCapturingCatch"/>
+
+    <!-- Follow PER standard for arrow functions -->
+    <rule ref="SlevomatCodingStandard.Functions.ArrowFunctionDeclaration">
+        <properties>
+            <property name="spacesCountAfterKeyword" value="0"/>
+            <property name="spacesCountBeforeArrow" value="1"/>
+            <property name="spacesCountAfterArrow" value="1"/>
+        </properties>
+    </rule>
+
+    <!-- Checks spacing in named argument -->
+    <rule ref="SlevomatCodingStandard.Functions.NamedArgumentSpacing"/>
 
     <!-- Forbid unused variables passed to closures via 'use' -->
     <rule ref="SlevomatCodingStandard.Functions.UnusedInheritedVariablePassedToClosure"/>
@@ -367,15 +400,6 @@
 
     <!-- Require the return type hint to have one space (i.e. function foo(): ?int) -->
     <rule ref="SlevomatCodingStandard.TypeHints.ReturnTypeHintSpacing"/>
-
-    <!-- Follow PRE standard for arrow functions -->
-    <rule ref="SlevomatCodingStandard.Functions.ArrowFunctionDeclaration">
-        <properties>
-            <property name="spacesCountAfterKeyword" value="0"/>
-            <property name="spacesCountBeforeArrow" value="1"/>
-            <property name="spacesCountAfterArrow" value="1"/>
-        </properties>
-    </rule>
 
     <!-- Forbid useless @var for constants -->
     <rule ref="SlevomatCodingStandard.TypeHints.UselessConstantTypeHint"/>

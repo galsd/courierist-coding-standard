@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 try {
     $foo = 123;
-} catch (Throwable $throwable) {
+} catch (Throwable) {
     // Empty catch is allowed.
 } finally {
 }
