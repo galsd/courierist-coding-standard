@@ -105,15 +105,6 @@
     <!-- Require comma after last element in a multi-line method/function declaration -->
     <rule ref="SlevomatCodingStandard.Functions.RequireTrailingCommaInDeclaration"/>
 
-    <!-- Forbid the use of "Abstract" in an abstract class name (e.g., AbstractFoo) -->
-    <rule ref="SlevomatCodingStandard.Classes.SuperfluousAbstractClassNaming"/>
-
-    <!-- Forbid the use of "Interface" in an interface name (e.g., FooInterface) -->
-    <rule ref="SlevomatCodingStandard.Classes.SuperfluousInterfaceNaming"/>
-
-    <!-- Forbid the use of "Trait" in a trait name (e.g., FooTrait) -->
-    <rule ref="SlevomatCodingStandard.Classes.SuperfluousTraitNaming"/>
-
     <!-- Require presence of constant visibility -->
     <rule ref="SlevomatCodingStandard.Classes.ClassConstantVisibility">
         <properties>
